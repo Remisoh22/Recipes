@@ -1,2 +1,2 @@
 # Recipes
-My first HTML projject
+My first HTML project
